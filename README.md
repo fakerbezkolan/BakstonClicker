@@ -52,7 +52,7 @@ Designed for minimal system overhead (**~0.1–0.3% CPU** while actively running
 
 ## Quick Start
 
-1. Download `BakstonClicker.exe` from the [Releases]([https://github.com/YOUR_USERNAME/BakstonClicker/releases/latest](https://github.com/fakerbezkolan/BakstonClicker/releases/tag/v1.0)) page and run it (no installation required).
+1. Download `BakstonClicker.exe` from the [Releases](https://github.com/fakerbezkolan/BakstonClicker/releases/latest) page and run it (no installation required).
 2. Select **Profile 1** or click **+ Add profile**.
 3. Click the **01 / ACTIVATION** field and press your desired hotkey or mouse button (default: `F6`).
 4. Click **02 / ACTION** (or use quick buttons **Left / Right / Middle**) to pick the repeated input.
